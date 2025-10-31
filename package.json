@@ -1,8 +1,11 @@
 {
-  "name": "moom-mcp",
+  "name": "@iflow-mcp/moom-mcp",
   "version": "2.0.0",
   "description": "MCP server for controlling Moom window layouts on macOS",
   "main": "src/index.js",
+  "bin": {
+    "moom-mcp": "src/index.js"
+  },
   "scripts": {
     "start": "node src/index.js",
     "test": "node test.js",
